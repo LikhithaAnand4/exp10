@@ -1,5 +1,5 @@
 from flask import Flask
-app=Flack(_name_)
+app=Flack(__name__)
 @app.route("/")
 def home():
   return "Hello student python docker container executed successfully"
